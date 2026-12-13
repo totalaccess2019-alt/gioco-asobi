@@ -9,6 +9,8 @@ Static app information, privacy policies, and support pages for Gioco Asobi, in 
 | App information | `index.html` | `index-en.html` |
 | Zoo privacy policy | `zoo-privacy.html` | `zoo-privacy-en.html` |
 | パンダ脳トレ / Where Pandas Fit iOS privacy policy | `pandoku-privacy.html` | `pandoku-privacy-en.html` |
+| 名画探偵 / Museum Mystery | `museum-support.html` | `museum-support-en.html` |
+| Museum Mystery privacy policy | `museum-privacy.html` | `museum-privacy-en.html` |
 | Contact & support | `contact.html` | `contact-en.html` |
 
 HTML と CSS のみで動作します。外部フォント、CDN、JavaScript、アクセス解析、広告、問い合わせフォームは使用しません。
