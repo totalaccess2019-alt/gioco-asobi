@@ -17,7 +17,7 @@ HTML と CSS のみで動作します。外部フォント、CDN、JavaScript、
 
 The site uses only HTML and CSS, without external fonts, CDNs, JavaScript, analytics, advertisements, or contact forms.
 
-Contact: giocoasobi@gmail.com
+App support — support@giocoasobi.com\n\nGeneral inquiries, privacy and deletion requests — contact@giocoasobi.com
 
 ## Hosting
 
